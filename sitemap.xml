@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>/sea/skill_planner/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/sea/affix_planner/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/sea/equipment/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/sea/cards/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/sea/monster_album/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/sea/maps/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/sea/events/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>/sea/study/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
